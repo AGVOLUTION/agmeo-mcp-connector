@@ -2,6 +2,8 @@
 
 # agmeo MCP connector
 
+[![mcptry](https://mcptry.com/badge/com.agmeo/agmeo)](https://mcptry.com/servers/com.agmeo/agmeo)
+
 The agmeo connector gives an AI assistant such as Claude, ChatGPT or Gemini access to your farm data in
 [agmeo](https://agmeo.com): fields, crops, operations, soil, satellite images, weather and more. You ask in
 your own words, the assistant looks up the answer in agmeo and, if you allow it, records work for you.
