@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.agmeo/agmeo",
+  "title": "agmeo",
+  "description": "Farm data from agmeo: fields, operations, soil, satellite, weather, nitrogen planning and reports.",
+  "version": "1.0.1",
+  "websiteUrl": "https://agmeo.com/insights/docs/mcp",
+  "repository": {
+    "url": "https://github.com/AGVOLUTION/agmeo-mcp-connector",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://agmeo.com/icon_agmeo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    },
+    {
+      "src": "https://agmeo.com/web-app-manifest-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agmeo.com/api/mcp"
+    }
+  ]
+}

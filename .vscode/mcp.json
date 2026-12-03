@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "agmeo": {
+      "type": "http",
+      "url": "https://agmeo.com/api/mcp"
+    }
+  }
+}
